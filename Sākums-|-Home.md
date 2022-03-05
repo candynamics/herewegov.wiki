@@ -1,0 +1,1 @@
+<a href="https://github.com/candynamics/herewegov/wiki/Kas-tas-ir%3F">Kas tas ir?</a>
