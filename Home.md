@@ -25,7 +25,7 @@ Tāpat tipiski ir tas, ka šādiem epastiem nav sasaistes ar konkrētiem klienti
 
 Un tamlīdzīgi jautājumi. 
 
-Dynamics CRM ir parocīgs veids, kā organizēt un pārskatīt minēto. 
+Dynamics CRM ir parocīgs veids, kā sistematizēt, organizēt un pārvaldīt minēto. 
 <img src="https://github.com/candynamics/herewegov/blob/main/hwg%20infoemail%20workflow.png" width="70%"/>
 ## Praktisks piemērs Epasts-> Pieteikums
 <img src="https://github.com/candynamics/herewegov/blob/main/hwg%20pajautaa.png" width="70%"/></br>
