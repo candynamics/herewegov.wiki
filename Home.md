@@ -11,5 +11,6 @@
 ### Projekti
 ### Pieteikumi
 ## Lietotāju lomas
+
 ## Organizatoriskā struktūra
 ## Automatizācija
