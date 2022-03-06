@@ -10,7 +10,8 @@
 ### Aktivitātes
 ### Projekti
 ### Pieteikumi
+#Drošība
 ## Lietotāju lomas
+## Loģika & Automatizācija
+### Ienākošo epastu apstrāde
 
-## Organizatoriskā struktūra
-## Automatizācija
