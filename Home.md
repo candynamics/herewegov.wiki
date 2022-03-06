@@ -10,7 +10,7 @@
 ### Aktivitātes
 ### Projekti
 ### Pieteikumi
-#Drošība
+# Drošība
 ## Lietotāju lomas
 ## Loģika & Automatizācija
 ### Ienākošo epastu apstrāde
