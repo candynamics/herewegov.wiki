@@ -19,8 +19,9 @@ Praktiski katrā organizācijā ir viena vai vairākas vispārīga rakstura epas
 Tāpat tipiski ir tas, ka šādiem epastiem nav sasaistes ar konkrētiem klientiem mūsu organizācijas vēsturē, t.i., organizācijas darbiniekam nav pieejama strukturētā veidā atrodama informācija par:
 * Vai ar šo klientu ir bijusi iepriekšēja sadarbība? Vai ir bijuši kādi agrāki pieprasījumi?
 * Ko mēs esam darījuši ar šo klientu pirms gada?
-* Vai šis klients šobrīd ir kādā no mūsu projektiem, pasākumiem, sadarbībaslīgumiem? 
+* Vai šis klients šobrīd ir kādā no mūsu projektiem, pasākumiem, sadarbības līgumiem? 
 * Cik daudz pieprasījumi ir bijuši no šī klienta? 
+* Vai šis ir mūsu "sarežģītais" klients vai "lieliskais" klients? 
 
 Un tamlīdzīgi jautājumi. 
 
