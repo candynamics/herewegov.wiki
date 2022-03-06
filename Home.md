@@ -3,7 +3,7 @@
 ## Kas ir Dynamics?
 ## Kas ir CRM?
 ## Kā domāt par CRM?
-# herewegov komponenti
+# Here we Gov komponenti
 ## Ierakstu veidi
 ### Organizācijas
 ### Kontaktpersonas
