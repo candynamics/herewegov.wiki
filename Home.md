@@ -1,5 +1,11 @@
 # Kas tas ir?
 ## Kas ir Here we Gov?
+<span><a href="https://github.com/candynamics/herewegov/wiki"> WIKI </a></span><br>
+<span><a href="https://github.com/orgs/candynamics/projects/1"> Projekts </a></span><br>
+<span><a href="https:https://github.com/candynamics/herewegov/discussions"> Diskusijas </a></span><br>
+<span><a href="https://github.com/candynamics/herewegov/releases/tag/herewegov"> Get HereWeGov </a></span><br>
+<span><a href="mailto:hi@systemheads.com"> Epasts saziņai </a></span><br>
+
 Here we Gov ir funkcionāls papildinājums <a href="https://dynamics.microsoft.com/en-us/sales/overview/">Microsoft Dynamics 365 for Sales</a> produktam. Risinājums ir veidots, domājot par Dynamics pielietojumu dažāda veida valsts iestādēs.
 
 Viens no vienkāršākajiem piemēriem, kā saprast HereweGov būtību, varētu būt šāds.
