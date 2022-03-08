@@ -19,7 +19,7 @@ Izsakoties analoģijās, varētu teikt, ka ar šiem rīkiem mums ir dota iespēj
 Here we Gov ir publiski pieejams projekts MIT licences formātā jebkuram interesentam bez maksas. Tas ir mans ieguldījums vienkārši ar mērķi vairot informētību, kustību un diskusijas Dynamics 365 for Sales jomā.
 
 ## Kas ir Dynamics?
-Dynamics ir Microsoft produktu saime ar ļoti plašu tvērumu. 
+<a href="https://dynamics.microsoft.com/en-us/what-is-dynamics365/">Dynamics</a> ir Microsoft produktu saime ar ļoti plašu tvērumu. 
 Šajā kontekstā konkrētais bāzes produkts, ar ko darbojamies, ir <a href="https://dynamics.microsoft.com/en-us/sales/overview/">Microsoft Dynamics 365 for Sales</a>. 
 Šajā kontekstā turpmāk izmantošu nosaukumus "**Dynamics CRM**" vai vienkārši "**CRM**". 
 
