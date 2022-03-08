@@ -66,7 +66,7 @@ Un tamlīdzīgi jautājumi.
 
 Dynamics CRM ir parocīgs veids, kā sistematizēt, organizēt un pārvaldīt minēto. 
 <img src="https://github.com/candynamics/herewegov/blob/main/hwg%20infoemail%20workflow.png" width="70%"/>
-**Praktisks piemērs Epasts-> Pieteikums**
+**Praktisks piemērs Epasts - Pieteikums**
 <img src="https://github.com/candynamics/herewegov/blob/main/hwg%20pajautaa.png" width="70%"/></br>
 
 # Saites
