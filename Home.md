@@ -16,6 +16,8 @@ Minētajās analoģijās **Dynamics varētu būt pielīdzināms Excel**, savukā
 Manuprāt, **viens no būtiskākajiem Microsoft Dynamics aspektiem** ir tas, šis produkts mums (klientiem, izstrādātājiem, lietotājiem) komplektā ar tā sākotnējo funkcionalitāti dod līdzi virkni rīku, metožu, iespēju, ar kuru palīdzību mēs varam **pielāgot Dynamics savas organizācijas specifiskajām vajadzībām**. 
 Izsakoties analoģijās, varētu teikt, ka ar šiem rīkiem mums ir dota iespēju veidot, pielāgot, sistematizēt un samērā dinamiski mainīt savas saimniecības organizatorisko "template" klientu un komunikācijas kontekstā. 
 
+Here we Gov ir publiski pieejams projekts MIT licences formātā. Tas ir mans ieguldījums vienkārši ar mērķi vairot informētību, kustību un diskusijas Dynamics 365 for Sales jomā. 
+
 ## Kas ir Dynamics?
 Dynamics ir Microsoft produktu saime ar ļoti plašu tvērumu. 
 Šajā kontekstā konkrētais bāzes produkts, ar ko darbojamies, ir <a href="https://dynamics.microsoft.com/en-us/sales/overview/">Microsoft Dynamics 365 for Sales</a>. 
