@@ -49,8 +49,8 @@ Tādēļ **paliekam pie "CRM"**.
 ### Aktivitātes
 ### Projekti
 ### Pieteikumi
-# Drošība
-## Lietotāju lomas
+## Drošība
+### Lietotāju lomas
 ## Loģika & Automatizācija
 ### Ienākošo epastu apstrāde
 Praktiski katrā organizācijā ir viena vai vairākas vispārīga rakstura epasta kastītes, kur jebkurš var iesūtīt nepieciešamo. Tipiski tā ir t.s. "shared" epasta kaste, kurai pieeja ir noteiktiem lietotājiem. Tipiski arī ir tas, ka šiem lietotājiem ir grūtības savā starpā saskaņoties par atbildēm uz šiem epastiem - vai kāds ir atbildējis, ko ir atbildējis, no kāda e-pasta atbildējis, vai ir nepieciešamas kādas tālākas darbības un tamlīdzīgi aspekti.
@@ -66,7 +66,7 @@ Un tamlīdzīgi jautājumi.
 
 Dynamics CRM ir parocīgs veids, kā sistematizēt, organizēt un pārvaldīt minēto. 
 <img src="https://github.com/candynamics/herewegov/blob/main/hwg%20infoemail%20workflow.png" width="70%"/>
-## Praktisks piemērs Epasts-> Pieteikums
+**Praktisks piemērs Epasts-> Pieteikums**
 <img src="https://github.com/candynamics/herewegov/blob/main/hwg%20pajautaa.png" width="70%"/></br>
 
 # Saites
