@@ -1,7 +1,3 @@
-### <span><a href="https://github.com/orgs/candynamics/projects/1"> Projekts </a></span><br>
-### <span><a href="https:https://github.com/candynamics/herewegov/discussions"> Diskusijas </a></span><br>
-### <span><a href="https://github.com/candynamics/herewegov/releases/tag/herewegov"> Get HereWeGov </a></span><br>
-### <span><a href="mailto:hi@systemheads.com"> Epasts saziņai </a></span><br>
 
 # Kas tas ir?
 ## Kas ir Here we Gov?
@@ -74,4 +70,7 @@ Dynamics CRM ir parocīgs veids, kā sistematizēt, organizēt un pārvaldīt mi
 <img src="https://github.com/candynamics/herewegov/blob/main/hwg%20pajautaa.png" width="70%"/></br>
 
 
-
+### <span><a href="https://github.com/orgs/candynamics/projects/1"> Projekts </a></span><br>
+### <span><a href="https:https://github.com/candynamics/herewegov/discussions"> Diskusijas </a></span><br>
+### <span><a href="https://github.com/candynamics/herewegov/releases/tag/herewegov"> Get HereWeGov </a></span><br>
+### <span><a href="mailto:hi@systemheads.com"> Epasts saziņai </a></span><br>
