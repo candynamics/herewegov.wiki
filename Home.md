@@ -1,6 +1,6 @@
 # Kas tas ir?
 ## Kas ir Here we Gov?
-Tas ir funkcionāls papildinājums <a href="https://dynamics.microsoft.com/en-us/sales/overview/">Microsoft Dynamics 365 for Sales</a> produktam. Risinājums ir veidots, domājot par Dynamics pielietojumu dažāda veida valsts iestādēs.
+Here we Gov ir funkcionāls papildinājums <a href="https://dynamics.microsoft.com/en-us/sales/overview/">Microsoft Dynamics 365 for Sales</a> produktam. Risinājums ir veidots, domājot par Dynamics pielietojumu dažāda veida valsts iestādēs.
 
 Viens no vienkāršākajiem piemēriem, kā saprast HereweGov būtību, varētu būt šāds.
 Izmantošu Excel kā piemēru, jo visi zina kas ir Microsoft Excel.
