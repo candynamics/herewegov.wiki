@@ -26,8 +26,15 @@ Dynamics ir Microsoft produktu saime ar ļoti plašu tvērumu.
 Taču Microsoft Dynamics produktu saimē ir atrodami risinājumi arī Enterprise Resource Planning, Project Management, Field Service, Human Resources, Finanšu pārvaldības un citiem mērķiem. Dynamics produkti organiski iederas vidēs, kur tiek izmantoti citi Microsoft risinājumi, piemēram, Microsoft 365, Power BI, Power Apps, Power Automate u.c. 
 
 ## Kas ir CRM?
-CRM ir saīsinājums no "Customer Relationship Management". 
-Nereti varam sastapties ar apzīmējumu XRM, kura nozīme ir "Anything" vai "Cross" "Relationship Management". XRM saīsinājuma doma ir tāda, ka mēs nedomājam par to, kā "menedžēt" specifiski mūsu "customers". Mums pārsvarā interesē dažāda veida informācijas, lietu, pasākumu kombinācija (tas būtu tas "x" jeb "anything", jeb "cross") mūsu Klientu kontekstā. 
+"CRM" ir saīsinājums no "Customer Relationship Management". 
+Nereti varam sastapties ar apzīmējumu "XRM", kura nozīme ir "Anything" vai "Cross" "Relationship Management". XRM doma ir tāda, ka mēs nedomājam tik daudz par to, kā "menedžēt" specifiski mūsu "c" jeb "customers". Mums pārsvarā interesē dažāda veida informācijas, lietu, pasākumu kombinācija (tas būtu tas "x" jeb "anything", jeb "cross") mūsu Klientu kontekstā. Tādēļ arī "XRM". 
+
+Taču praktiskā robeža starp CRM un  XRM ir neskaidra un drīzāk subjektīva nekā definēta.
+Manuprāt, raugoties uz vadošajiem CRM risinājumiem šodien, varam teikt, ka tie visi ir kategorijā "XRM", nevis "CRM".
+
+**Taču**... Mana praktiskā pieredze rāda, ka ir vienkāršāk izmantot visiem zināmu apzīmējumu "**CRM**". Un ar to saprast ... ko nu kurš saprot. Neesmu nekad dzirdējis, ka ikdienā kāds CRM sauktu par XRM. 
+
+Tādēļ **paliekam pie "CRM"**. 
 
 
 ## Kā domāt par CRM?
