@@ -64,7 +64,7 @@ Tāpat tipiski ir tas, ka šādiem epastiem nav sasaistes ar konkrētiem klienti
 
 Un tamlīdzīgi jautājumi. 
 
-Dynamics CRM ir parocīgs veids, kā sistematizēt, organizēt un pārvaldīt minēto. 
+Dynamics CRM ir parocīgs veids, kā sistematizēt, organizēt un pārvaldīt minēto, šajā gadījumā raugoties no ienākošā "info@organizacija.gov.lv" e-pasta kastītes skatu punkta. 
 <img src="https://github.com/candynamics/herewegov/blob/main/hwg%20infoemail%20workflow.png" width="70%"/>
 
 
