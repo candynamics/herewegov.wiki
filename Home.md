@@ -1,6 +1,8 @@
 # Kas tas ir?
-## Kas ir herewegov?
-Viens no vienkāršākajiem piemēriem, kā saprast HereweGov risinājuma būtību, varētu būt šāds.
+## Kas ir Here we Gov?
+Tas ir funkcionāls papildinājums <a href="https://dynamics.microsoft.com/en-us/sales/overview/">Microsoft Dynamics 365 for Sales</a> produktam. Risinājums ir veidots, domājot par Dynamics pielietojumu dažāda veida valsts iestādēs.
+
+Viens no vienkāršākajiem piemēriem, kā saprast HereweGov būtību, varētu būt šāds.
 Izmantošu Excel kā piemēru, jo visi zina kas ir Microsoft Excel.
 
 **Iztēlojamies Excel**. -> Tagad iztēlojamies **Excel Template**.
@@ -8,16 +10,26 @@ Izmantošu Excel kā piemēru, jo visi zina kas ir Microsoft Excel.
 Template ir kādas Excel funkcionalitātes un izmantoto komponentu kopums. Taču Excel kā tāds pamatā ir vienkārši Excel. 
 Dažādās organizācijās, dažādiem lietotājiem, dažādiem kontekstiem Excel vai tajā izmantotā Template pielietojums, visticamāk, būs atšķirīgs. Taču tas tik un tā ir un paliek Excel. Template var izmantot vai var neizmantot. Var izmantot 15 dažādus Templates. 
 
-**Pārejam atpakaļ pie Dynamics**. 
-Minētajās analoģijās **Dynamics varētu būt pielīdzināms Excel**, savukārt **HereweGov būtu pielīdzināms Excel Template**, izsakoties ļoti tēlaini. Var izmantot Dynamics tā OOB (Out Of the Box) izskatā (analoģijās tas būtu vienkārši atvērts tukšs Excel fails). Var izmantot Dynamics komplektā ar HereweGov vai virkni no virknes pieejamiem citiem līdzīga rakstura risinājumiem jeb Templates. 
+**Pārejam atpakaļ pie Here we Gov un <a href="https://dynamics.microsoft.com/en-us/sales/overview/">Dynamics</a>**. 
+Minētajās analoģijās **Dynamics varētu būt pielīdzināms Excel**, savukārt **HereweGov būtu pielīdzināms Excel Template**. Tas ir izsakoties ļoti tēlaini. Dynamics produktu var pietiekoši komfortabli izmantot tā OOB (Out Of the Box) izskatā (analoģijās tas būtu vienkārši atvērts tukšs Excel fails, kur sākam veidot sev nepieciešamo). Dynamics var izmantot kombinācijā ar HereweGov vai kādu no neskaitāmiem pieejamiem citiem līdzīga rakstura Dynamics risinājumiem jeb Templates. 
 
-Taču tas nav viss! Viens no būtiskākajiem aspektiem Microsoft Dynamics kontekstā ir tas, Dynamics mums (klientiem, izstrādātājiem, lietotājiem) līdz ar Dynamics kā produktu tā sākotnējā izskatā dod līdzi virkni rīku, metožu, iespēju, ar kuru palīdzību mēs varam pielāgot Dynamics savas organizācijas specifiskajām vajadzībām. 
+Manuprāt, **viens no būtiskākajiem Microsoft Dynamics aspektiem** ir tas, šis produkts mums (klientiem, izstrādātājiem, lietotājiem) komplektā ar tā sākotnējo funkcionalitāti dod līdzi virkni rīku, metožu, iespēju, ar kuru palīdzību mēs varam **pielāgot Dynamics savas organizācijas specifiskajām vajadzībām**. 
 Izsakoties analoģijās, varētu teikt, ka ar šiem rīkiem mums ir dota iespēju veidot, pielāgot, sistematizēt un samērā dinamiski mainīt savas saimniecības organizatorisko "template" klientu un komunikācijas kontekstā. 
 
 ## Kas ir Dynamics?
+Dynamics ir Microsoft produktu saime ar ļoti plašu tvērumu. 
+Šajā kontekstā konkrētais bāzes produkts, ar ko darbojamies, ir <a href="https://dynamics.microsoft.com/en-us/sales/overview/">Microsoft Dynamics 365 for Sales</a>. 
+Šajā kontekstā turpmāk izmantošu nosaukumus "**Dynamics CRM**" vai vienkārši "**CRM**". 
+
+Taču Microsoft Dynamics produktu saimē ir atrodami risinājumi arī Enterprise Resource Planning, Project Management, Field Service, Human Resources, Finanšu pārvaldības un citiem mērķiem. Dynamics produkti organiski iederas vidēs, kur tiek izmantoti citi Microsoft risinājumi, piemēram, Microsoft 365, Power BI, Power Apps, Power Automate u.c. 
 
 ## Kas ir CRM?
+CRM ir saīsinājums no "Customer Relationship Management". 
+Nereti varam sastapties ar apzīmējumu XRM, kura nozīme ir "Anything" vai "Cross" "Relationship Management". XRM saīsinājuma doma ir tāda, ka mēs nedomājam par to, kā "menedžēt" specifiski mūsu "customers". Mums pārsvarā interesē dažāda veida informācijas, lietu, pasākumu kombinācija (tas būtu tas "x" jeb "anything", jeb "cross") mūsu Klientu kontekstā. 
+
+
 ## Kā domāt par CRM?
+
 # Here we Gov komponenti
 ## Ierakstu veidi
 ### Organizācijas
